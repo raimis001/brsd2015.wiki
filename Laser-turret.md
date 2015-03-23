@@ -1,6 +1,6 @@
 Laser turret.
 
-"name":"Lāzers (L)",
+"name":"Lāzers (L)",<br />
 "price":50,
 "hp":75,
 "damage":50,
