@@ -1,10 +1,10 @@
 Laser turret.
 
-"name":"Lāzers (L)",<br />
-"price":50,
-"hp":75,
-"damage":50,
-"speed":0.8,
-"time":1.5,
-"distance":10,
-"energy":-30
+"name":"Lāzers (L)"<br />
+"price":50<br />
+"hp":75<br />
+"damage":50<br />
+"speed":0.8<br />
+"time":1.5<br />
+"distance":10<br />
+"energy":-30<br />
